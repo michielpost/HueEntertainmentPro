@@ -1,9 +1,111 @@
 .preview-wrapper {
     position: relative;
+    height: clamp(420px, calc(100dvh - 210px), 1400px);
+    min-height: 420px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #020208;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
 }
 
 .preview-wrapper:fullscreen {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
     background: #000;
+}
+
+#container {
+    position: absolute;
+    inset: 0;
+}
+
+::deep canvas {
+    display: block;
+}
+
+.preview-hud {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    pointer-events: none;
+}
+
+.hud-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(8, 10, 22, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: rgba(240, 245, 255, 0.9);
+    font-size: 0.78rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.hud-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #2a1e66;
+    box-shadow: 0 0 10px #2a1e66;
+}
+
+.hud-label {
+    opacity: 0.65;
+    font-weight: 600;
+}
+
+.hud-value {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    min-width: 2.2em;
+    text-align: right;
+}
+
+.hud-meter {
+    position: relative;
+    width: 72px;
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    overflow: hidden;
+}
+
+.hud-meter-fill {
+    position: absolute;
+    inset: 0;
+    transform-origin: left center;
+    transform: scaleX(0);
+    background: linear-gradient(90deg, #22d3ff, #8b5cf6, #ff2fd6);
+    border-radius: 999px;
+    transition: transform 0.2s ease-out;
+}
+
+.preview-hint {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 5;
+    pointer-events: none;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+@media (max-width: 720px) {
+    .preview-hint {
+        display: none;
+    }
 }
 
 .fullscreen-btn {

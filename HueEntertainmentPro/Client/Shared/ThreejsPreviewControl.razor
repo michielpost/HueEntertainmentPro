@@ -6,6 +6,19 @@
 
 <div class="preview-wrapper" id="threejsPreviewWrapper">
     <div id="container"></div>
+    <div class="preview-hud" aria-hidden="true">
+        <div class="hud-chip">
+            <span class="hud-swatch" data-hud="swatch"></span>
+            <span class="hud-label">Lights</span>
+            <span class="hud-value" data-hud="lights">0</span>
+        </div>
+        <div class="hud-chip">
+            <span class="hud-label">Energy</span>
+            <span class="hud-meter"><span class="hud-meter-fill" data-hud="meter"></span></span>
+            <span class="hud-value" data-hud="energy">0%</span>
+        </div>
+    </div>
+    <div class="preview-hint" aria-hidden="true">Drag to orbit &middot; Scroll to zoom &middot; Double-click to reset</div>
     <button class="fullscreen-btn" type="button" title="Toggle fullscreen" @onclick="ToggleFullscreen">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M1 1h5v2H3v3H1V1zm14 0v5h-2V3h-3V1h5zM1 15v-5h2v3h3v2H1zm14 0h-5v-2h3v-3h2v5z" />

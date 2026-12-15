@@ -21,10 +21,6 @@ Using Hue Entertainment Pro, you can merge these areas into one area to apply ef
 
 ![3D preview](screenshots/2d_preview.gif)
 
-## Live Demo
-NOTE: You can't use this demo to connect to your own bridge. But you can use the two included Demo Areas to view a simulation.  
-DEMO:  [https://huelightdj.azurewebsites.net/](https://huelightdj.azurewebsites.net/)
-
 ### Demo with 32 Hue Light Strips on 5 bridges
 [![Hue Entertainment demo with 32 Hue Light Strips](screenshots/vimeo_preview2.png)](https://vimeo.com/292273983) [![Hue Light DJ with 32 Hue LED strips](screenshots/vimeo_preview.png)](https://vimeo.com/290011309)
 
