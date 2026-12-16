@@ -3,6 +3,10 @@ Old name: Hue Light DJ
 
 [![Build .NET](https://github.com/michielpost/HueEntertainmentPro/actions/workflows/build.yml/badge.svg)](https://github.com/michielpost/HueEntertainmentPro/actions/workflows/build.yml)
 
+## Standalone preview demos
+
+[Open the standalone light show demo](https://michielpost.github.io/HueEntertainmentPro/)
+
 ## What is it?
 This web app can connect to multiple Philips Hue Bridges over the local network. It uses the Hue Entertainment API to update the lights almost instantly.
 
@@ -42,10 +46,6 @@ Using Hue Entertainment Pro, you can merge these areas into one area to apply ef
 - Uses SQLite for storage
 
 ![3D preview](screenshots/3d_preview.gif)
-
-## Standalone preview demos
-
-[Open the standalone light show demo](https://michielpost.github.io/HueEntertainmentPro/)
 
 ## Tech
 - ASP.Net Core 11.0 backend
