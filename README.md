@@ -43,6 +43,10 @@ Using Hue Entertainment Pro, you can merge these areas into one area to apply ef
 
 ![3D preview](screenshots/3d_preview.gif)
 
+## Standalone preview demos
+
+[Open the standalone light show demo](https://michielpost.github.io/HueEntertainmentPro/)
+
 ## Tech
 - ASP.Net Core 11.0 backend
 - SignalR for realtime communication from server to client

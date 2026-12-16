@@ -114,7 +114,11 @@ else if (proAreas.Any())
             <FluentStack Orientation="Orientation.Vertical" VerticalGap="12px">
                 <FluentText As="TextTag.H4" Size="TextSize.Size500" Weight="TextWeight.Bold">Grid Demo</FluentText>
                 <FluentText As="TextTag.Paragraph">2 bridges with lights in a grid layout</FluentText>
-                <FluentButton Appearance="ButtonAppearance.Primary" @onclick="() => NavigateToPlay(ProAreaPlay.demo1Id)" IconStart="@(new Icons.Regular.Size16.Play())">Start</FluentButton>
+                <FluentStack Orientation="Orientation.Horizontal" HorizontalGap="12px">
+                    <FluentButton Appearance="ButtonAppearance.Primary" @onclick="() => NavigateToPlay(ProAreaPlay.demo1Id)" IconStart="@(new Icons.Regular.Size16.Play())">Start</FluentButton>
+                    <FluentLink Href="demo-2d.html" Target="LinkTarget.Blank">Standalone 2D</FluentLink>
+                    <FluentLink Href="demo-3d.html" Target="LinkTarget.Blank">Standalone 3D</FluentLink>
+                </FluentStack>
             </FluentStack>
         </FluentCard>
     </FluentGridItem>

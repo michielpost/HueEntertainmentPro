@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A standalone 3D light show preview from Hue Entertainment Pro. No Hue bridge or backend required." />
+  <title>3D Light Show · Hue Entertainment Pro</title>
+  <link rel="stylesheet" href="css/demo.css" />
+</head>
+<body data-renderer="3d">
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark"></span>Hue Entertainment Pro</div>
+    <nav class="view-links" aria-label="Preview type">
+      <a class="view-link" href="demo-2d.html">2D preview</a>
+      <a class="view-link" href="demo-3d.html" aria-current="page">3D preview</a>
+    </nav>
+  </header>
+
+  <main class="demo-shell">
+    <div class="demo-heading">
+      <div>
+        <p class="eyebrow">Standalone grid demo</p>
+        <h1>3D light show</h1>
+        <p class="subtitle">24 virtual lights. No bridge, account, or backend required.</p>
+      </div>
+    </div>
+
+    <div class="effect-bar" role="group" aria-label="Light show effects">
+      <button class="effect-btn" type="button" data-effect="auto" aria-pressed="true">Auto show</button>
+      <button class="effect-btn" type="button" data-effect="rainbow" aria-pressed="false">Rainbow</button>
+      <button class="effect-btn" type="button" data-effect="wave" aria-pressed="false">Wave</button>
+      <button class="effect-btn" type="button" data-effect="chase" aria-pressed="false">Chase</button>
+      <button class="effect-btn" type="button" data-effect="pulse" aria-pressed="false">Pulse</button>
+      <button class="effect-btn" type="button" data-effect="sparkle" aria-pressed="false">Sparkle</button>
+      <span class="effect-status" data-effect-status>Auto show</span>
+    </div>
+
+    <section class="preview-wrapper" id="previewWrapper" aria-label="Animated 3D light show">
+      <div id="container"></div>
+      <div class="preview-hud" aria-hidden="true">
+        <div class="hud-chip">
+          <span class="hud-swatch" data-hud="swatch"></span>
+          <span class="hud-label">Lights</span>
+          <span class="hud-value" data-hud="lights">0</span>
+        </div>
+        <div class="hud-chip">
+          <span class="hud-label">Energy</span>
+          <span class="hud-meter"><span class="hud-meter-fill" data-hud="meter"></span></span>
+          <span class="hud-value" data-hud="energy">0%</span>
+        </div>
+      </div>
+      <div class="preview-hint" aria-hidden="true">Drag to orbit &middot; Scroll to zoom &middot; Double-click to reset</div>
+      <p class="preview-error" id="previewError" hidden>The preview could not start. Please use a browser with WebGL enabled.</p>
+      <button class="fullscreen-btn" type="button" data-fullscreen title="Toggle fullscreen" aria-label="Toggle fullscreen">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M1 1h5v2H3v3H1V1zm14 0v5h-2V3h-3V1h5zM1 15v-5h2v3h3v2H1zm14 0h-5v-2h3v-3h2v5z" />
+        </svg>
+      </button>
+    </section>
+
+    <footer class="demo-footer">
+      <a href="https://github.com/michielpost/HueEntertainmentPro" target="_blank" rel="noopener noreferrer">Use with your own Hue setup · GitHub</a>
+      <span>Default grid layout</span>
+    </footer>
+  </main>
+
+  <script type="module" src="js/demo.js"></script>
+</body>
+</html>

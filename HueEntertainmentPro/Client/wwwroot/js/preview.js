@@ -308,7 +308,7 @@ function addLightToContainer(light) {
 }
 
 function createGlowSprite(x, y, blendMode) {
-  var glowRing = PIXI.Sprite.fromImage("../glow.png");
+  var glowRing = PIXI.Sprite.fromImage("glow.png");
   glowRing.anchor.set(0.5, 0.5);
   glowRing.height = 0;
   glowRing.width = 0;
